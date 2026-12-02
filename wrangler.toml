@@ -1,0 +1,8 @@
+name = "digital-letter"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# Bind your Cloudflare KV Namespace here or in the Cloudflare Pages Dashboard:
+# [[kv_namespaces]]
+# binding = "LETTER_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
